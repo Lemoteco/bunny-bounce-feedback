@@ -1,0 +1,30 @@
+name: "A/B · 两版对比"
+description: "比较两版的手感、节奏与新鲜感"
+title: "[A/B] "
+body:
+  - type: markdown
+    attributes:
+      value: "[试玩 A 版](https://bunny-trail-a-dlemo.builtnova65.chatgpt.site/) · [试玩 B 版](https://bunny-trail-b-dlemo.builtnova65.chatgpt.site/)  \n反馈公开可见，请勿上传个人信息。"
+  - type: input
+    id: playtest
+    attributes:
+      label: "实际试玩情况"
+      description: "设备、浏览器、局数、最佳跳数或分数。无法打开时写明卡在哪一步。"
+      placeholder: "例如 iPad / Safari，3 局，最高 15 跳"
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "更想再玩哪一版，为什么？"
+      description: "请分开写 A、B 的观察，说明你最想保留的瞬间。"
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: "操作、音效和动效"
+      description: "第一跳是否看懂？哪次跳跃、落地或获奖时的声音和动画让你印象最深？从第几跳开始想停下或重来？"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "下一个惊喜"
+      description: "如果只能改一件事，你希望下一跳发生什么？"
