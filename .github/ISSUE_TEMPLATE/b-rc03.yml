@@ -1,0 +1,30 @@
+name: "B · RC03 · 有声教学"
+description: "提交 B 版的体验、故障或建议"
+title: "[B] "
+body:
+  - type: markdown
+    attributes:
+      value: "[打开 B 版](https://bunny-trail-b-dlemo.builtnova65.chatgpt.site/)  \n反馈公开可见，请勿上传个人信息。"
+  - type: input
+    id: playtest
+    attributes:
+      label: "实际试玩情况"
+      description: "设备、浏览器、局数、最佳跳数或分数。无法打开时写明卡在哪一步。"
+      placeholder: "例如 iPad / Safari，3 局，最高 15 跳"
+  - type: textarea
+    id: feedback
+    attributes:
+      label: "B 版最想保留或改进的地方"
+      description: "请写清具体场景。报告故障时，请写重现步骤、预期和实际结果。"
+    validations:
+      required: true
+  - type: textarea
+    id: sound
+    attributes:
+      label: "操作、音效和动效"
+      description: "第一跳是否看懂？哪次跳跃、落地或获奖时的声音和动画让你印象最深？从第几跳开始想停下或重来？"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "下一个惊喜"
+      description: "如果只能改一件事，你希望下一跳发生什么？"
